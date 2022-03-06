@@ -35,4 +35,4 @@
             }
         }
     }
-    arrOut->size = pos;                                            //Una vez se agregaron todos los numeros, toma el valor final de la posicoin y se le asigna al tamaño del arreglo final
+    arrOut->size = pos;                                            //Una vez se agregaron todos los numeros, toma el valor final de la posicion y se le asigna al tamaño del arreglo final
