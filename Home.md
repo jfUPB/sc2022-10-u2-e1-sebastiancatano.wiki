@@ -22,8 +22,8 @@
     for(int i = 0; i < arrIn1->size; i++){          //Se recorren los elementos del primer arreglo  
         for(int j = 0; j < arrIn2->size; j++){      //Mientras el ciclo anterior recorre un numero del arreglo1, este ciclo recorre todos los numeros del arreglo2
             if(*(arrIn1->pdata+i) == *(arrIn2->pdata+j)){          //Si encuentra una coincidencia mientras recorre los ciclos,-
-                for(int k = 0; k < pos; k++){                      //-recorre el ciclo de salida-
-                    if(*(arrOut->pdata+k) == *(arrIn1->pdata+i)){  //-y se fija si el numero de la coincidencia ha sido guardado antes en el arreglo de salida
+                for(int k = 0; k < pos; k++){                      //-se empieza a recorrer el ciclo de salida-
+                    if(*(arrOut->pdata+k) == *(arrIn1->pdata+i)){  //-y se fija si el numero de la coincidencia ya ha sido guardado antes en el arreglo de salida
                         a = 1;                                     //Si sí fue guardado antes, la condicion "a" se vuelve = 1, y se salta el "if" que viene, el cual se encarga de guardar los numeros de las coincidencias en el arreglo de salida
                     }
                 }
@@ -31,7 +31,7 @@
                     *(arrOut->pdata+pos) = *(arrIn1->pdata+i);     //Se guarda el numero
                     pos++;                                         //Aumenta la posicion en el arreglo de salida
                 }
-                a = 0;               
+                a = 0;                                             //Se reinicia la condicion en caso de ser alterada
             }
         }
     }
